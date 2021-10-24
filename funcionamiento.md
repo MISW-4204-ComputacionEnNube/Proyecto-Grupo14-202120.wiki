@@ -15,23 +15,21 @@
 4. Verificar funcionamiento de nginx, comando: sudo sudo systemctl status nginx.service.<br>
 5. crear servicio para el servidor de aplicaciones gunicorn, el nombre del servicio "apig14", comando: sudo nano /etc/systemd/system/apig14.service.<br>
 6. Contenido del archivo apig14.service:<br>
-``
-<br>
+```
 [Unit]
 Description=Gunicorn instance to serve Gunicorn apig14
 After=network.target
 
 [Service]
-User=jlopez
+User=user
 Group=www-data
-WorkingDirectory=/home/jlopez/Proyecto-Grupo14-202120/Backend
-Environment="PATH=/home/jlopez/Proyecto-Grupo14-202120/Backend/venv/bin"
-ExecStart=/home/jlopez/Proyecto-Grupo14-202120/Backend/venv/bin/gunicorn --workers 4 --bind unix:apig14.sock -m 007 wsgi:app
+WorkingDirectory=/home/user/Proyecto-Grupo14-202120/Backend
+Environment="PATH=/home/user/Proyecto-Grupo14-202120/Backend/venv/bin"
+ExecStart=/home/user/Proyecto-Grupo14-202120/Backend/venv/bin/gunicorn --workers 4 --bind unix:apig14.sock -m 007 wsgi:app
 
 [Install]
 WantedBy=multi-user.target
-``
-Nota: lineas delimitan el contenido del archivo.<br>
+```
 7. Las rutas son absolutas, cambie user por su usuario.<br>
 8. Agregue su usuario al grupo www-data, comando: sudo usermod user -a -G www-data.<br>
 9. Inicie el servicio, comando: sudo systemctl start apig14.<br>
@@ -40,18 +38,18 @@ Nota: lineas delimitan el contenido del archivo.<br>
 ![Gunicorn](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/blob/master/images/gunicorn.png)<br>
 12. Configure el servicios en nginx, comando: sudo nano /etc/nginx/sites-available/apig14.<br>
 13. Contenido del archivo apig14 para nginx.<br>
----
-server {<br>
-    listen 8080;<br>
-    server_name 192.168.1.10;<br>
 
-    location / {<br>
-        include proxy_params;<br>
-        proxy_pass http://unix:/home/user/Proyecto-Grupo14-202120/Backend/apig14.sock;<br>
-    }<br>
-}<br>
----
-Nota: lineas delimitan el contenido del archivo.<br>
+```
+server {
+    listen 8080;
+    server_name 192.168.1.10;
+
+    location / {
+        include proxy_params;
+        proxy_pass http://unix:/home/user/Proyecto-Grupo14-202120/Backend/apig14.sock;
+    }
+}
+```
 14. Se esta configurando el puerto 8080 y en server_name, se coloca el dominio, en este caso la ip de la máquina local.<br>
 15. Elazar el registro a los sitios habilitados, comando: sudo ln -s /etc/nginx/sites-available/apig14 /etc/nginx/sites-enabled.<br>
 16. Prueba de funcionamiento de nginx, comando: sudo nginx -t.<br>
