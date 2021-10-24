@@ -59,3 +59,6 @@ server {
 19. Borrar regla del firewall, comando: sudo ufw delete allow 5000.<br>
 20. Habilitar Nginx en el firewall, comando: sudo ufw allow 'Nginx Full'.
 
+## Base Datos PostgreSQL.
+
+1.
