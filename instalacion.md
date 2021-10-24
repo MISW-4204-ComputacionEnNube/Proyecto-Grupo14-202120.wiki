@@ -69,3 +69,5 @@ server {
 6. Para salir se puede digitar exit o \q.
 7. se puede ingresar a la base de datos, comendo: ```\c vynils```.
 8. El contenido se puede ver son un ```SELECT * FROM nombre_tabla;```.
+9. Las tablas las crea la API una vez empiece a funcionar.
+10. Las funcionalidades de la Api las puede ver en el ítem Funcionamiento.
