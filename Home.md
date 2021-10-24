@@ -14,7 +14,3 @@
 | Harold Enrique Castro Barrera| Juan Sebastián Navarro Orjuela |
 | Mario José Villamizar Cano|
 
-##
-## Aplicación.
-* [Producción]()
-* [Desarrollo]()
