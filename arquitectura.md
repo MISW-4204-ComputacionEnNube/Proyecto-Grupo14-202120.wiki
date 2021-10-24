@@ -4,3 +4,8 @@
 ### 1. Modelo de Contexto.
 
 ![Contexto](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/blob/master/images/Contexto.png)
+
+### 2. Modelo de Dominio.
+
+![Contexto](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/blob/master/images/Dominio.png)
+
