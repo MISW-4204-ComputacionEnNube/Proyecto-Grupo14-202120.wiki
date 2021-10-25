@@ -8,7 +8,7 @@
 
 * La aplicación requiere del código almacenado en el presente repositorio y la configuración presentada para su [instalación](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/wiki/instalacion). <br>
 
-* Para su funcionamiento puede consultar la documentación realizada a través de Postman y que puede descargar y consultar desde el presente repositorio. <br>
+* Para su funcionamiento puede consultar la documentación realizada a través de [Postman](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/blob/master/Docs_Postman/API%20-%20Proyecto-Grupo14-202120.postman_collection.json) y que puede descargar desde el presente repositorio. <br>
 
 * Realizadas las pruebas de estrés por carga y desempeño, se puede concluir que la máquina virtual suministrada con las características presentadas no alcanza para dar cumplimiento a los criterios de aceptación establecidos. <br>
 
