@@ -4,5 +4,5 @@
 * [Arquitectura](arquitectura)
 * [Consideraciones](consideraciones)
 * [Escenarios](escenarios)
-* [Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/EcyUEHJ9fzBHq2463eWWAWMBL4qclC6GFkRXHOw4VRBcFA?e=O4MLVO) ó [Doc Pruebas](https://drive.google.com/file/d/160WdEGCLNJZr1AcTmGLfi9KK_2n1nl-h/view?usp=sharing)
+* [Uniandes Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/EcyUEHJ9fzBHq2463eWWAWMBL4qclC6GFkRXHOw4VRBcFA?e=O4MLVO) ó [Google Pruebas](https://drive.google.com/file/d/160WdEGCLNJZr1AcTmGLfi9KK_2n1nl-h/view?usp=sharing)
 * [Rappi](https://padlet-uploads.storage.googleapis.com/1397963991/12a9b8689c0e1634b4c529e8e9f1667c/Grupo14_MISO.mp4)
