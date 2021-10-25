@@ -10,13 +10,13 @@
 
 * Para su funcionamiento puede consultar la documentación realizada a través de Postman y que puede descargar y consultar desde el presente repositorio. <br>
 
-* Realizadas las pruebas de estrés por carga y desempeño, se puede concluir la máquina virtual dadas las características presentadas tiene un buen desempeño teniendo en cuenta los criterios de aceptación establecidos. <br>
+* Realizadas las pruebas de estrés por carga y desempeño, se puede concluir que la máquina virtual suministrada con las características presentadas no alcanza para dar cumplimiento a los criterios de aceptación establecidos. <br>
 
 * Según lo evidenciado en publicación realizada en la [página web](https://hackersandslackers.com/deploy-flask-uwsgi-nginx), sitio de [Todd Birchard](https://hackersandslackers.com/author/todd/) es mejor utilizar como servidor de aplicaciones Web Server Gateway Interface "uWSGI", ello se puede consultar en su artículo de donde fue extraida la siguiente imágen: <br>
 
 ![uWSGI](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/blob/master/images/uWSGI.png) <br>
 
-* También es importante tener en cuenta que se obtiene muchos más rendimiento y mejor desempeño si mejoramos la memoria y la cantidad de procesamiento de muestra máquina al doble para la ejecución de la aplicación. <br>
+* Creemos que para dar cumplimiento a los criterios de aceptación se requiere una máquina cuando menos tres veces más potente que la suministrada para el ejercicio, es decir, unos 6GB de memoria RAM y seis (6) vCPUs, también se recomienda mejorar el almacenamiento, teniendo en cuenta que no se ha estipulado una política de conservación de la información ni de borrado de la misma. <br>
 
 * También es importante tener en cuenta la cantidad de tareas que se encuentra ejecutando nuestro Gunicorn, que para nuestro caso fueron cuatro (4) las cuales están asociadas al sock que utiliza Nginx. <br>
 
