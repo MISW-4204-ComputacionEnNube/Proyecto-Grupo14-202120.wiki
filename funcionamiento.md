@@ -15,4 +15,4 @@
 6. Actualizar una tarea específica PUT ```/api/tasks/<int:id_task>```.
 7. Eliminar una tarea específica DELETE ```/api/tasks/<int:id_task>```.
 8. Descargar un archivo GET ```/api/files/<filename>```.
-9. Para mayor información revise la documentación de la API.
+9. Para mayor información revise la [documentación](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/blob/master/Docs_Postman/API%20-%20Proyecto-Grupo14-202120.postman_collection.json) de la API en Postman.
