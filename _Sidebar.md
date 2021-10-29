@@ -10,7 +10,6 @@
 * [Video demostración API](https://uniandes-edu-co.zoom.us/rec/share/o6UjAnkXKUY2JWuBP0GIqmSPhTuvPgRPO043s09Hx9FYTsBddVNFOoXGvtiKHnpg.XcCvXNe6a8B6diHo?startTime=1635382984000)
 ### Sistema conversión Cloud - AWS
 * [Documento de la arquitectura](documento2)
-* [Requerimientos de desarrollo y despliegue](requerimientos2)
 * [Actividades requeridas para la migración](migracion)
 * [Aplicación sobre AWS](appaws)
 * [Escenarios de pruebas]()
