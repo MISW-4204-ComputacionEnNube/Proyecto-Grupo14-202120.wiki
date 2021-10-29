@@ -15,5 +15,4 @@
 * [Aplicación sobre AWS](appaws)
 * [Escenarios de pruebas]()
 * [Resultados de las pruebas]()
-* [Consideraciones de la aplicación](concideraciones2)
 * [Release]()
