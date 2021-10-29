@@ -71,7 +71,11 @@ server {
 2. Una vez se en el servicio, crear usuario nube, comando: ```CREATE ROLE nube WITH CREATEDB LOGIN PASSWORD 'Grupo14';```. <br>
 3. Después crear la base de datos vynils, comando: ```CREATE DATABASE vynils WITH OWNER nube;``` para el usuario nube.
 
-## Configurar NFS Worker.
+## Configurar Worker.
 
+1. Copiar el script convert.sh descargado en del repositoio. <br>
+2. Configurar el servicio CRON de ubuntu server para su ejecución cada xx minutos.
+
+## Configurar NFS
 1. Copiar el script convert.sh descargado en del repositoio. <br>
 2. Configurar el servicio CRON de ubuntu server para su ejecución cada xx minutos.
