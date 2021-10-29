@@ -12,7 +12,7 @@
 1. Actualice Ubuntu (recomendado 20.04), comando: ```sudo apt update```.<br>
 2. Instalar librerias, comando: ```sudo apt install python3-pip python3-dev build-essential libssl-dev libffi-dev python3-setuptools```.<br>
 3. Instalar servidor proxy nginx, comando: ```sudo apt install nginx```.<br>
-4. Verificar funcionamiento de nginx, comando: ```sudo sudo systemctl status nginx.service```.<br>
+4. Verificar funcionamiento de nginx, comando: ```sudo systemctl status nginx.service```.<br>
 5. crear servicio para el servidor de aplicaciones gunicorn, el nombre del servicio "apig14", comando: ```sudo nano /etc/systemd/system/apig14.service```, puede utilizar otro editor de texto, en este caso se usa nano.<br>
 6. Contenido del archivo apig14.service:<br>
 ```
@@ -36,7 +36,7 @@ WantedBy=multi-user.target
 10. Habilite el servicio, comando: ```sudo systemctl enable apig14```.<br>
 11. Verifique el estado del servicio, comando: ```sudo systemctl status apig14```.<br>
 ![Gunicorn](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/blob/master/images/gunicorn.png)<br>
-12. Configure el servicios en nginx, comando: ```csudo nano /etc/nginx/sites-available/apig14```.<br>
+12. Configure el servicios en nginx, comando: ```sudo nano /etc/nginx/sites-available/apig14```.<br>
 13. Contenido del archivo apig14 para nginx.<br>
 
 ```
