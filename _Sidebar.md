@@ -8,3 +8,12 @@
 * [Video Rappi](https://padlet-uploads.storage.googleapis.com/1397963991/12a9b8689c0e1634b4c529e8e9f1667c/Grupo14_MISO.mp4) - [Padlet Rappi](https://uniandes.padlet.org/pajesse10/misw_4204_tec_slas_2120_t2)
 * [Release](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/releases/tag/V1.0.0)
 * [Video demostración API](https://uniandes-edu-co.zoom.us/rec/share/o6UjAnkXKUY2JWuBP0GIqmSPhTuvPgRPO043s09Hx9FYTsBddVNFOoXGvtiKHnpg.XcCvXNe6a8B6diHo?startTime=1635382984000)
+### Sistema conversión Cloud - AWS
+* [Documento de la arquitectura](documento2)
+* [Requerimientos de desarrollo y despliegue](requerimientos2)
+* [Actividades requeridas para la migración](migracion)
+* [Aplicación sobre AWS](appaws)
+* [Escenarios de pruebas]()
+* [Resultados de las pruebas]()
+* [Consideraciones de la aplicación](concideraciones2)
+* [Release]()
