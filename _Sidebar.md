@@ -14,5 +14,5 @@
 * [Aplicación sobre AWS](appaws)
 * [Escenarios de pruebas]()
 * [Resultados de las pruebas]()
-* [Release]()
+* [Release](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/releases/tag/V2.0.0)
 * [Farmacia 'Kluuvin Apteekki']()
