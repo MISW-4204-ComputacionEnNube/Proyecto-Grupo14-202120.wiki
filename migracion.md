@@ -48,6 +48,7 @@ WantedBy=multi-user.target
 server {
     listen 8080;
     server_name 172.16.1.251;
+    client_max_body_size 100M;
 
     location / {
         include proxy_params;
