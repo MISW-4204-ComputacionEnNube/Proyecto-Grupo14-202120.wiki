@@ -74,8 +74,12 @@ server {
 ## Configurar Worker.
 
 1. Copiar el script convert.sh descargado en del repositoio. <br>
-2. Configurar el servicio CRON de ubuntu server para su ejecución cada xx minutos.
+2. Configurar el servicio CRON de ubuntu server para su ejecución cada 10 minutos.
 
 ## Configurar NFS
-1. Copiar el script convert.sh descargado en del repositoio. <br>
-2. Configurar el servicio CRON de ubuntu server para su ejecución cada xx minutos.
+1. xxx. <br>
+2. xxx.
+
+## Configurar SES
+1. xxx. <br>
+2. xxx.
