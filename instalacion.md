@@ -43,6 +43,7 @@ WantedBy=multi-user.target
 server {
     listen 8080;
     server_name 192.168.1.10;
+    client_max_body_size 100M;
 
     location / {
         include proxy_params;
