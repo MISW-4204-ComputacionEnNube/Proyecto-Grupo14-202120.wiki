@@ -6,12 +6,13 @@
 5. Realizar los ajustes al código de la aplicación en el repositorio de GitHub, en el archivo credenciales.json, con la dirección de la base de datos y adaptar el script para el envío de mensajes a través de correo ya que esta habilitada para hacer el envío de mensajes por Slack. <br>
 6. Descargar el repositorio, url: https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120. en la instancia ```Web Server```. <br>
 7. Ir a la carpeta del proyecto, comando: ```cd Proyecto-Grupo14-202120/Backend```. <br>
-8. Crear ambiente virtual, comando: ```python3 -m venv venv```. <br>
-9. Activar ambiente virtual, comando: ```source venv/bin/activate```. <br>
-10. Instalar requerimientos, comando: ```pip install -r requirements.txt```. <br>
-11. La API la puede ejecutar con los comandos: ```flask run -h 0.0.0.0``` ó ```python3 app.py```. <br>
-12. Cancelar la ejecución de la API, combinación de teclas Ctrl+c.<br>
-13. Desactivar ambiente virtual, comando: ```deactivate```.<br>
+8. Instalara ambiente virtual, comando: ```sudo apt install python3.8-venv```. <br>
+9. Crear ambiente virtual, comando: ```python3 -m venv venv```. <br>
+10. Activar ambiente virtual, comando: ```source venv/bin/activate```. <br>
+11. Instalar requerimientos, comando: ```pip install -r requirements.txt```. <br>
+12. La API la puede ejecutar con los comandos: ```flask run -h 0.0.0.0``` ó ```python3 app.py```. <br>
+13. Cancelar la ejecución de la API, combinación de teclas Ctrl+c.<br>
+14. Desactivar ambiente virtual, comando: ```deactivate```.<br>
 
 ## Configurar el servicios de Gunicorn y Nginx en la instancia ```Web Server```.
 1. Actualice Ubuntu (recomendado 20.04), comando: ```sudo apt update```.<br>
