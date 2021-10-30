@@ -1,12 +1,13 @@
 ## Instalación de la API.
 1. Descargar el repositorio, url: https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120. <br>
 2. Ir a la carpeta, comando: ```cd Proyecto-Grupo14-202120/Backend```. <br>
-3. Crear ambiente virtual, comando: ```python3 -m venv venv```. <br>
-4. Activar ambiente virtual, comando: ```source venv/bin/activate```. <br>
-5. Instalar requerimientos, comando: ```pip install -r requirements.txt```. <br>
-6. La API la puede ejecutar con los comandos: ```flask run -h 0.0.0.0``` ó ```python3 app.py```. <br>
-7. Cancelar la ejecución de la API, combinación de teclas Ctrl+c.<br>
-8. Desactivar ambiente virtual, comando: ```deactivate```.<br>
+3. Instalar ambiente virtual, comando: ```sudo apt install python3.8-venv```. <br>
+4. Crear ambiente virtual, comando: ```python3 -m venv venv```. <br>
+5. Activar ambiente virtual, comando: ```source venv/bin/activate```. <br>
+6. Instalar requerimientos, comando: ```pip install -r requirements.txt```. <br>
+7. La API la puede ejecutar con los comandos: ```flask run -h 0.0.0.0``` ó ```python3 app.py```. <br>
+9. Cancelar la ejecución de la API, combinación de teclas Ctrl+c.<br>
+9. Desactivar ambiente virtual, comando: ```deactivate```.<br>
 
 ## Configuración de Gunicorn y Nginx.
 1. Actualice Ubuntu (recomendado 20.04), comando: ```sudo apt update```.<br>
