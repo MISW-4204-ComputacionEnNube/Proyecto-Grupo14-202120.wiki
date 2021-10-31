@@ -12,8 +12,11 @@
 
 ## Configurar ```SES```.
 
-1. xxx. <br>
-2. xxx.
+1. Acceda a la página de configuración de SES en AWS. <br>
+2. Durante el proceso de creación del servicios se retorna un nombre de usuario y contraseña para el servicio SMTP. Estos datos son muy importantes por que serán usados posteriormente en el proceso de envío de los emails.
+2. A continuación, se debe solicitar una cuenta de correo que se utilizará como base para el envío de los emails. Esta cuenta es validada mediante un correo electrónico que envía la plataforma AWS.
+3. Una vez validada la cuenta de envío se hace el mismo proceso con la cuenta de recepción, debido a que se está en un entorno de desarrollo gratuito.
+4. Validada la cuenta de recepción AWS entrega un endpoint al cual se debe apuntar la solicitud de envio de los empails, que para el caso del proyecto es email-smtp.us-east-1.amazonaws.com.
 
 ## Configurar ```Web Server```.
 
@@ -89,7 +92,9 @@ server {
 2. Como usuario root instalar la aplicación de conversión de formato de audio: ```sudo apt-get install ffmpeg```. <br>
 3. Descargar el repositorio, url: https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120. en el home del usuario ubuntu. <br>
 4. El script de ejecución de conversión reside en: ```/home/ubuntu/Proyecto-Grupo14-202120/Backend/scripts/convert.sh```. <br>
-5. Configurar el servicio CRON de ubuntu server para su ejecución cada 10 minutos. <br>
+5. Para que el worker pueda consultar la base de datos y enviar mensajes de notificación, es necesario ajustar los endpoints establecidos en las secciones anteriores en el archivo  ```/home/ubuntu/Proyecto-Grupo14-202120/Backend/scripts/convert.sh```.
+6. Adicionalmente se deben colocar los valores de smt_user y smt_password retornados al crear el servicio SES.
+7. Configurar el servicio CRON para que ejecute el script de conversión cada 10 minutos. <br>
 
 ## Configurar ```NFS```.
 
