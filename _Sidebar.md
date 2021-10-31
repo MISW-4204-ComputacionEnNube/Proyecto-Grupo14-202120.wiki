@@ -13,6 +13,6 @@
 * [Actividades requeridas para la migración](migracion)
 * [Aplicación sobre AWS](appaws)
 * [Escenarios de pruebas](escenarios_aws)
-* [Resultados de las pruebas]()
+* [Resultados de las pruebas](resultados_aws)
 * [Release V2.0.0](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/releases/tag/V2.0.0)
-* [Farmacia 'Kluuvin Apteekki']()
+* [Farmacia 'Kluuvin Apteekki'](farmacia)
