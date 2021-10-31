@@ -17,7 +17,7 @@ En las pruebas de estrés el tiempo de respuesta promedio de la aplicación debe
 
 Probar cuál es la máxima cantidad de archivos que pueden ser procesados por minuto en la aplicación local. <br>
 
-El escenario y los resultados de las pruebas de estrés deberán ser documentados con gráficas que ilustran cómo se comporta la aplicación a medida que el número de usuarios procesando archivos se incrementa, hasta llegar al punto en que el tiempo para iniciar el procesamiento de un archivo enviado por un usuario supere los 10 minutos (600 segundos). <br>
+El escenario y los resultados de las pruebas de estrés deberán ser documentados con gráficas que ilustran cómo se comporta la aplicación a medida que el número de archivos se incrementa, hasta llegar al punto en que el tiempo para iniciar el procesamiento de un archivo enviado por un usuario supere los 10 minutos (600 segundos). <br>
 
 ### Restricciones del escenario.
 
