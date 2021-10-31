@@ -12,7 +12,7 @@
 * [Documento de la arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EckjWHomacRNqSRbyNfHnwkBm29sV-t5k3oAgOfcYEnFGQ?e=fAbpnN)
 * [Actividades requeridas para la migración](migracion)
 * [Aplicación sobre AWS](appaws)
-* [Escenarios de pruebas](escenarios aws)
+* [Escenarios de pruebas](escenarios_aws)
 * [Resultados de las pruebas]()
 * [Release V2.0.0](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/releases/tag/V2.0.0)
 * [Farmacia 'Kluuvin Apteekki']()
