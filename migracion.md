@@ -10,12 +10,12 @@
 2. Una vez esté habilitado el servicio, crear el usuario nube, comando: ```CREATE ROLE nube WITH CREATEDB LOGIN PASSWORD 'Grupo14';```. <br>
 3. Después asigne la base de datos vynils al usuario nube, comando: ```ALTER DATABASE vynils OWNER nube;```. <br>
 
-## Configurar SES
+## Configurar ```SES```.
 
 1. xxx. <br>
 2. xxx.
 
-## Configurar la instancia ```Web Server```.
+## Configurar ```Web Server```.
 
 1. Conectarse por SSH a la instancia de ```Web Server```. <br>
 2. Clone el repositorio github desde la url: https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120. <br>
@@ -83,7 +83,7 @@ server {
 27. Recargar los servicios, comando: ```sudo systemctl daemon-reload```. <br>
 28. Habilitar Nginx en el firewall, comando: ```sudo ufw allow 'Nginx Full'```. <br>
 
-## Configurar Worker.
+## Configurar ```Worker```.
 
 1. Conectarse a la instancia por SSH. <br>
 2. Como usuario root instalar la aplicación de conversión de formato de audio: ```sudo apt-get install ffmpeg```. <br>
@@ -91,7 +91,7 @@ server {
 4. El script de ejecución de conversión reside en: ```/home/ubuntu/Proyecto-Grupo14-202120/Backend/scripts/convert.sh```. <br>
 5. Configurar el servicio CRON de ubuntu server para su ejecución cada 10 minutos. <br>
 
-## Configurar NFS
+## Configurar ```NFS```.
 
 1. Conectarse a la instancia ```NFS``` por SSH. <br>
 2. Instale el paquete mediante el comando ```sudo apt-get install nfs-kernel-server```, que le permitirá compartir los directorios en red. <br>
