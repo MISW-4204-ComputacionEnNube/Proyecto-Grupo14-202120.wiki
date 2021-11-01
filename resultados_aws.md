@@ -1,12 +1,12 @@
 # Conclusiones Identificadas con las Pruebas de Estrés Ejecutadas. 
 
-1. Pruebas de Estrés 
+## 1. Pruebas de Estrés 
 
  
 
  
 
-2. Pruebas de Conversión 
+## 2. Pruebas de Conversión 
  
 
 Se realizaron dos tipos de pruebas de conversión, ambos con las siguientes condiciones: 
@@ -25,9 +25,9 @@ De manera comparativa, la aproximación secuencial es más eficiente en tiempo y
 
 # Consideraciones para Escalamiento. 
 
-1. Mejorar la Capacidad de Carga. 
+## 1. Mejorar la Capacidad de Carga. 
  
 
-2. Conversión de Archivos. 
+## 2. Conversión de Archivos. 
 
 El escalamiento del proceso de conversión, según las pruebas realizadas, es definido en primera medida por la memoria RAM disponible y luego por la CPU. Es posible que, con una máquina con más de una CPU disponible, la aproximación de ejecución paralela sea la acertada respecto de la ejecución serial. 
