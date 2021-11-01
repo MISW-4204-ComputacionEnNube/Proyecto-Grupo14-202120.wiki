@@ -15,4 +15,4 @@
 * [Escenarios de pruebas](escenarios_aws)
 * [Resultados de las pruebas](resultados_aws)
 * [Release V2.0.0](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/releases/tag/V2.0.0)
-* [Farmacia 'Kluuvin Apteekki'](farmacia)
+* [Farmacia 'Kluuvin Apteekki'](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/EUd8T2JINJpIoYt34H1_UJ0BgSQ7jF0wzBFMw2Om5wHbwQ?e=fLfRYO)
