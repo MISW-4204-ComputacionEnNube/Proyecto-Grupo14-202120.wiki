@@ -10,9 +10,9 @@
 * [Video demostración API](https://uniandes-edu-co.zoom.us/rec/share/o6UjAnkXKUY2JWuBP0GIqmSPhTuvPgRPO043s09Hx9FYTsBddVNFOoXGvtiKHnpg.XcCvXNe6a8B6diHo?startTime=1635382984000)
 ### Sistema conversión Cloud - AWS
 * [Documento de la arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EckjWHomacRNqSRbyNfHnwkBm29sV-t5k3oAgOfcYEnFGQ?e=fAbpnN) en proceso
-* [Actividades requeridas para la migración](migracion) ok
-* [Aplicación sobre AWS](appaws) ok
-* [Escenarios de pruebas](escenarios_aws) ok
+* [Actividades requeridas para la migración](migracion)
+* [Aplicación sobre AWS](appaws)
+* [Escenarios de pruebas](escenarios_aws)
 * [Resultados de las pruebas]() pendiente
-* [Release V2.0.0](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/releases/tag/V2.0.0) ok
-* [Farmacia 'Kluuvin Apteekki'](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/EUd8T2JINJpIoYt34H1_UJ0BgSQ7jF0wzBFMw2Om5wHbwQ?e=fLfRYO) ok
+* [Release V2.0.0](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/releases/tag/V2.0.0)
+* [Farmacia 'Kluuvin Apteekki'](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/EUd8T2JINJpIoYt34H1_UJ0BgSQ7jF0wzBFMw2Om5wHbwQ?e=fLfRYO)
