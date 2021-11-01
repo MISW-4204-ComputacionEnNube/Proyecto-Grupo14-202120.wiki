@@ -13,6 +13,6 @@
 * [Actividades requeridas para la migración](migracion)
 * [Aplicación sobre AWS](appaws)
 * [Escenarios de pruebas](escenarios_aws)
-* [Resultados de las pruebas]() <span style="color:red"> *Pendiente* </span>
+* [Resultados de las pruebas](resultados_aws) <span style="color:red"> *En proceso* </span>
 * [Release V2.0.0](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/releases/tag/V2.0.0)
 * [Farmacia 'Kluuvin Apteekki'](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/EUd8T2JINJpIoYt34H1_UJ0BgSQ7jF0wzBFMw2Om5wHbwQ?e=fLfRYO)
