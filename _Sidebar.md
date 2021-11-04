@@ -9,7 +9,7 @@
 * [Release V1.0.0](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/releases/tag/V1.0.0)
 * [Video demostración API](https://uniandes-edu-co.zoom.us/rec/share/o6UjAnkXKUY2JWuBP0GIqmSPhTuvPgRPO043s09Hx9FYTsBddVNFOoXGvtiKHnpg.XcCvXNe6a8B6diHo?startTime=1635382984000)
 ### Sistema conversión Cloud - AWS
-* [Documento de la arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EckjWHomacRNqSRbyNfHnwkBm29sV-t5k3oAgOfcYEnFGQ?e=fAbpnN) <span style="color:red"> *En Proceso* </span>
+* [Documento de la arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EdYiIqm4jI5KqKgGDG8t0GgBW2HspmYwRMbf1hwpwReEUw?e=D3AuFB) <span style="color:red"> *En Proceso* </span>
 * [Actividades requeridas para la migración](migracion)
 * [Aplicación sobre AWS](appaws)
 * [Escenarios de pruebas](escenarios_aws)
