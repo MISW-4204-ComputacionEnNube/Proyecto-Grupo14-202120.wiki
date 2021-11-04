@@ -12,7 +12,6 @@
 * [Documento de la arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EckjWHomacRNqSRbyNfHnwkBm29sV-t5k3oAgOfcYEnFGQ?e=OY4o9p) <span style="color:red"> *En Proceso* </span>
 * [Actividades requeridas para la migración](migracion)
 * [Aplicación sobre AWS](appaws)
-* [Escenarios de pruebas](escenarios_aws)
-* [Resultados de las pruebas](resultados_aws) <span style="color:red"> *En proceso* </span>
+* [Escenarios y Pruebas de Estrés](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EQwRSD7cBOZCkjpALud4Ct8B6sZQIPjPXxusPIFY7J3j8w?e=4eaIgY) <span style="color:red"> *En proceso* </span>
 * [Release V2.0.0](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/releases/tag/V2.0.0)
 * [Farmacia 'Kluuvin Apteekki'](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/EUd8T2JINJpIoYt34H1_UJ0BgSQ7jF0wzBFMw2Om5wHbwQ?e=fLfRYO)
