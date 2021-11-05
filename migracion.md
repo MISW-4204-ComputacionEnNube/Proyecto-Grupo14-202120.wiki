@@ -1,10 +1,10 @@
-##  Crear las instancias EC2 en Amazon AWS.
+##  Crear las instancias Elastic Compute Cloud (EC2) en Amazon AWS.
 
 1. Crear la instancia EC2 para el ```Web Server```. <br>
 2. Crear la instancia EC2 para el ```Worker```. <br>
 3. Crear la instancia EC2 para el ```NFS```. <br>
 
-## Servicio RDS con Base Datos PostgreSQL.
+## Servicio Relational Database Service (RDS) con Base Datos PostgreSQL.
 
 1. Crear el servicio RDS para emplear PostgreSQL, indicándolo que cree de una vez la base de datos vynils. <br>
 2. Una vez esté habilitado el servicio, crear el usuario nube, comando: ```CREATE ROLE nube WITH CREATEDB LOGIN PASSWORD 'Grupo14';```. <br>
@@ -18,7 +18,7 @@
 3. Una vez validada la cuenta de envío se hace el mismo proceso con la cuenta de recepción, debido a que se está en un entorno de desarrollo gratuito.
 4. Validada la cuenta de recepción AWS entrega un endpoint al cual se debe apuntar la solicitud de envio de los empails, que para el caso del proyecto es email-smtp.us-east-1.amazonaws.com.
 
-## Configurar ```Web Server```.
+## Configurar ```Web Server``` en Instancia EC2.
 
 1. Conectarse por SSH a la instancia de ```Web Server```. <br>
 2. Clone el repositorio github desde la url: https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120. <br>
@@ -86,7 +86,7 @@ server {
 27. Recargar los servicios, comando: ```sudo systemctl daemon-reload```. <br>
 28. Habilitar Nginx en el firewall, comando: ```sudo ufw allow 'Nginx Full'```. <br>
 
-## Configurar ```Worker```.
+## Configurar ```Worker``` en Instancia EC2.
 
 1. Conectarse a la instancia por SSH. <br>
 2. Como usuario root instalar la aplicación de conversión de formato de audio: ```sudo apt-get install ffmpeg```. <br>
@@ -96,7 +96,7 @@ server {
 6. Adicionalmente se deben colocar los valores de smt_user y smt_password retornados al crear el servicio SES.
 7. Configurar el servicio CRON para que ejecute el script de conversión cada 10 minutos. <br>
 
-## Configurar ```NFS```.
+## Configurar ```Elastic File System (NFS)```.
 
 1. Conectarse a la instancia ```NFS``` por SSH. <br>
 2. Instale el paquete mediante el comando ```sudo apt-get install nfs-kernel-server```, que le permitirá compartir los directorios en red. <br>
