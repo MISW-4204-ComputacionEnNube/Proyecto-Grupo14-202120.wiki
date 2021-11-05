@@ -15,4 +15,4 @@
 * [Escenarios y Pruebas de Estrés](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EQwRSD7cBOZCkjpALud4Ct8B6sZQIPjPXxusPIFY7J3j8w?e=4eaIgY) <span style="color:red"> *En proceso* </span>
 * [Release V2.0.0](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/releases/tag/V2.0.0)
 * [Farmacia 'Kluuvin Apteekki'](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/EUd8T2JINJpIoYt34H1_UJ0BgSQ7jF0wzBFMw2Om5wHbwQ?e=fLfRYO) <br>
-Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez77_uniandes_edu_co/Ef23_hMgxxtMvPm83skIYJkBJuQiSEdZMRz61Ci1nFefPA?e=Mt1xue), [API](), Pruebas [Estrés]() y [Carga]()
+Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez77_uniandes_edu_co/Ef23_hMgxxtMvPm83skIYJkBJuQiSEdZMRz61Ci1nFefPA?e=Mt1xue) - [API]() <br> Pruebas: [Estrés]() y [Carga]()
