@@ -10,7 +10,7 @@
 2. Una vez esté habilitado el servicio, crear el usuario nube, comando: ```CREATE ROLE nube WITH CREATEDB LOGIN PASSWORD 'Grupo14';```. <br>
 3. Después asigne la base de datos vynils al usuario nube, comando: ```ALTER DATABASE vynils OWNER nube;```. <br>
 
-## Configurar ```SES```.
+## Configurar ```Simple Email Service (SES)```.
 
 1. Acceda a la página de configuración de SES en AWS. <br>
 2. Durante el proceso de creación del servicios se retorna un nombre de usuario y contraseña para el servicio SMTP. Estos datos son muy importantes por que serán usados posteriormente en el proceso de envío de los emails.
