@@ -16,7 +16,7 @@
 2. Durante el proceso de creación del servicios se retorna un nombre de usuario y contraseña para el servicio SMTP. Estos datos son muy importantes por que serán usados posteriormente en el proceso de envío de los emails.
 2. A continuación, se debe solicitar una cuenta de correo que se utilizará como base para el envío de los emails. Esta cuenta es validada mediante un correo electrónico que envía la plataforma AWS.
 3. Una vez validada la cuenta de envío se hace el mismo proceso con la cuenta de recepción, debido a que se está en un entorno de desarrollo gratuito.
-4. Validada la cuenta de recepción AWS entrega un endpoint al cual se debe apuntar la solicitud de envio de los empails, que para el caso del proyecto es email-smtp.us-east-1.amazonaws.com.
+4. Validada la cuenta de recepción AWS entrega un endpoint al cual se debe apuntar la solicitud de envío de los emails, que para el caso del proyecto es email-smtp.us-east-1.amazonaws.com.
 
 ## Configurar ```Web Server``` en Instancia EC2.
 
