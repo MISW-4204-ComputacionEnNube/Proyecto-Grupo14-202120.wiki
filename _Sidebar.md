@@ -25,12 +25,7 @@ Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez7
 * [Aplicación sobre AWS](appaws2) Pendiente
 * [Escenarios y Pruebas de Estrés]() Pendiente
 * [Release V3.0.0]() Pendiente
-* Casos de Estudio.
-- [AWS sin Alta](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/Ed30cGdWghpDrwY1gAGg1C0BU0OAyRqLQ9sNjobqeLMuUQ?e=SBrn8m) <br>
-- [AWS con Alta](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EfacvbI_f1ZFjDWy07bJQkwBk3xvZDV3yJQYIJtAKRSERw) Pendiente <br>
-* Sustentación.
-- [AWS]() Pendiente <br>
-- [API]() Pendiente <br>
-* Pruebas.
-- [Estrés]() Pendiente <br>
-- [Carga]() Pendiente<br>
+* Casos de Estudio AWS. [sin Alta](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/Ed30cGdWghpDrwY1gAGg1C0BU0OAyRqLQ9sNjobqeLMuUQ?e=SBrn8m),
+[con Alta](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EfacvbI_f1ZFjDWy07bJQkwBk3xvZDV3yJQYIJtAKRSERw) Pendiente <br>
+* Sustentación. [AWS](), Pendiente [API]() Pendiente <br>
+* Pruebas. [Estrés](), Pendiente [Carga]() Pendiente
