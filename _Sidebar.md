@@ -18,3 +18,19 @@
 Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez77_uniandes_edu_co/Ef23_hMgxxtMvPm83skIYJkBJuQiSEdZMRz61Ci1nFefPA?e=Mt1xue) - [API](https://uniandes-my.sharepoint.com/:v:/g/personal/h_funeme_uniandes_edu_co/EbnQsXqy_ChCnz6-LdZXCXsBFch5ixZQDiuq-DVfth7WFQ?e=AjGA0M) <br> Pruebas: <br>* [Estrés](https://uniandes-my.sharepoint.com/:v:/g/personal/b_algutria_uniandes_edu_co/Eekx1kUaNe1BoKyrFzUg5AoBnkspFbaVUQtOAP1D0S-dMQ?e=ALsf7u) <br> * Carga <br>
    > [Video de explicación](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salinasv_uniandes_edu_co/ETfyQCjk7idItG_oXQcP4pIBnZZpkysq80ApNjatOsy3Og?e=fzkFAd) <br>
    > [Video de ejecución](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salinasv_uniandes_edu_co/EcShTmDDhLpAkUpfIVHIAW8BsrVXL3tz-DjFJhjlBHRzIg?e=n8sOwP)
+
+### Sistema conversión AWS 2
+* [Documento arquitectura]() Pendiente
+* [Actividades Requeridas Migración](migracionaws2) Pendiente
+* [Aplicación sobre AWS](appaws2) Pendiente
+* [Escenarios y Pruebas de Estrés]() Pendiente
+* [Release V3.0.0]() Pendiente
+* Casos de Estudio.
+- [AWS sin Alta](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/Ed30cGdWghpDrwY1gAGg1C0BU0OAyRqLQ9sNjobqeLMuUQ?e=SBrn8m) <br>
+- [AWS con Alta](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EfacvbI_f1ZFjDWy07bJQkwBk3xvZDV3yJQYIJtAKRSERw) Pendiente <br>
+* Sustentación.
+- [AWS]() Pendiente <br>
+- [API]() Pendiente <br>
+* Pruebas.
+- [Estrés]() Pendiente <br>
+- [Carga]() Pendiente<br>
