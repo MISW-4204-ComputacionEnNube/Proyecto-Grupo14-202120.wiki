@@ -20,7 +20,7 @@ Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez7
    > [Video de ejecución](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salinasv_uniandes_edu_co/EcShTmDDhLpAkUpfIVHIAW8BsrVXL3tz-DjFJhjlBHRzIg?e=n8sOwP)
 
 ### Sistema conversión AWS 2
-* [Documento arquitectura]() Pendiente
+* [Documento arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EWbwQeN-7_BGo6ez6jLu8RUBLdVGPC6KuWoNijj6gvkA-A?e=FENIzf) Pendiente
 * [Actividades Requeridas Migración](migracionaws2) Pendiente
 * [Aplicación sobre AWS](appaws2) Pendiente
 * [Escenarios y Pruebas de Estrés]() Pendiente
