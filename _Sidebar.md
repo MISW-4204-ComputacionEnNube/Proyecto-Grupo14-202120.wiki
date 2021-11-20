@@ -23,7 +23,7 @@ Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez7
 * [Documento arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EWbwQeN-7_BGo6ez6jLu8RUBLdVGPC6KuWoNijj6gvkA-A?e=FENIzf) Pendiente
 * [Actividades Requeridas Migración](migracionaws2) Pendiente
 * [Aplicación sobre AWS](appaws2) Pendiente
-* [Escenarios y Pruebas de Estrés]() Pendiente
+* [Escenarios y Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EdCZcHWwUQpDmJM-Pf81tW0BWrkBbQRS0SMOWvHSdzMmZQ?e=WbeI5U) Pendiente
 * [Release V3.0.0]() Pendiente
 * Casos de Estudio AWS. [sin Alta](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/Ed30cGdWghpDrwY1gAGg1C0BU0OAyRqLQ9sNjobqeLMuUQ?e=SBrn8m),
 [con Alta](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EfacvbI_f1ZFjDWy07bJQkwBk3xvZDV3yJQYIJtAKRSERw) Pendiente <br>
