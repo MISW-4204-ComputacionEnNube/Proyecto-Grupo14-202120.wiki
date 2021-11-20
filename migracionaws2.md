@@ -20,7 +20,8 @@
 
 1. xx
 2. Emplenado el siguiente script:
-```#!/usr/bin/bash
+```
+#!/usr/bin/bash
 # -*- coding: utf-8 -*-
 ​
 # ----------------------------------------------------------------------------
@@ -125,7 +126,8 @@ if [ ! -d $Proyecto ]; then
     echo "Se presento un error en la descarga del repositorio"
   fi
 echo "Instalación terminada "`date '+%Y%m%d%H%M%S'`
-fi```
+fi
+```
 3. El script es lanzado en cada una de las instacias scaladas al momento de su creación.
 
 ## Se mantiene la Configuración del ```Worker``` en Instancia EC2.
