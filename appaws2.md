@@ -5,5 +5,5 @@
 * Utiliza Relational Database Service (RDS) para la gestion de la base de datos PostgreSQL.
 * Los archivos son guradados y despachados desde el servicio Simple Cloud Storage (S3), servicio al cual pueden acceder diractamente los usuarios para la descarga del archivo una ves convertido.
 * La aplicación utiliza el servicio de correo electrónico Simple Email Service (SES) para notificar a los usuarios una vez el archivo a sido convertido.
-* Arquitectura actual. <br>
+* Arquitectura actual. <br> <br>
 ![AWS2](https://github.com/J3LopezL/Imagenes/blob/main/AWS-API.png)
