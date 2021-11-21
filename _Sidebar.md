@@ -27,5 +27,5 @@ Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez7
 * [Release V3.0.0]() Pendiente
 * Casos de Estudio AWS. <br> [sin Alta Disponibilidad](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/Ed30cGdWghpDrwY1gAGg1C0BU0OAyRqLQ9sNjobqeLMuUQ?e=SBrn8m) <br>
 [con Alta Disponibilidad](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/ES_LVLZXY-lJkmc4mRrXQtQBLsmDWQSGzbRvV_ZCsvPiAQ?e=Xpp4AA) <br>
-* Sustentación. <br> [AWS]() Pendiente <br> [API]() Pendiente <br>
+* Sustentación. <br> [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salinasv_uniandes_edu_co/ETKLGI5-7ldPjCyO00BoVx0BvA70PHhtB6AKSEu-_6FpKg?e=2I0Ccm) <br> [API]() Pendiente <br>
 * Pruebas. <br> [Estrés](), Pendiente <br>[Carga]() Pendiente
