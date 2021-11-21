@@ -1,10 +1,107 @@
 ##  Terminar la instancia Elastic Compute Cloud (EC2) del Servicio Web.
 
-1. Parar y terminar la instancia EC2 que teniamos para el Servicio Web.
+1. Parar y terminar la instancia EC2 que se tenía habilitada en la entrega anterior para el Servicio Web.
+
+## Crear la plantilla de instanciación de las máquinas virtuales Web.
+
+1. Acceder al servicio EC2.
+2. Buscar en el menú izquierdo en la parte superior la etiqueta Instancias. Allí seleccionar la opción Plantillas de lanzamiento.
+3. Seleccionar el botón Crear Plantilla de Lanzamiento.
+4. En la ventana de formulario llenar la información solicitada.
+5. Importante, en la parte final del formulario, en los detalles avanzados, se solicita 'datos de usuario' en donde se debe incluir el script bash de ajuste del funcionamiento de la máquina virtual:
+
+user="ubuntu"<br>
+group="www-data"<br>
+pro_name="Proyecto-Grupo14-202120"<br>
+proyecto="/home/$user/$pro_name"<br>
+api="/home/$user/$pro_name/Backend"<br>
+url="https://github.com/MISW-4204-ComputacionEnNube/$pro_name.git"<br>
+api_service="apig14"<br>
+port="8080"<br>
+ip=`ip addr | grep "inet " | grep "eth0" | cut -d ' ' -f 6 | cut -d '/' -f 1`<br>
+echo "Inicia la configuración instancia web "`date '+%Y%m%d%H%M%S'`<br>
+apt update -y<br>
+apt install git python3-venv python3-pip python3-dev build-essential -y<br>
+apt install libssl-dev libffi-dev python3-setuptools nginx awscli ffmpeg -y<br>
+mkdir -p /home/$user/.aws<br>
+echo -e "[default]<br>
+aws_access_key_id = AKIA2VWXL5JUUTXUH57Q<br>
+aws_secret_access_key = mo+WraoZbiNfJePR9EE5wlKfI0vExnr3tdNK5Ln<br>
+" > /home/$user/.aws/credentials<br>
+mkdir -p /root/.aws<br>
+echo -e "[default]<br>
+aws_access_key_id = AKIA2VWXL5JUUTXUH57Q<br>
+aws_secret_access_key = mo+WraoZbiNfJePR9EE5wlKfI0vExnr3tdNK5Ln<br>
+" > /root/.aws/credentials<br>
+cd /home/$user<br>
+git clone $url<br>
+if [ ! -d $proyecto ];<br>
+then<br>
+ echo "Se presento un error en la descarga del repositorio"<br>
+ exit 1<br>
+fi<br>
+if [ ! -d $Api ];<br>
+then<br>
+ echo "Se presento un error en la descarga del repositorio"<br>
+ exit 2<br>
+fi<br>
+usermod $user -a -G $group<br>
+chown -R $user:$group $proyecto<br>
+chmod -R a+rw $proyecto<br>
+cd $api<br>
+python3 -m venv venv<br>
+source venv/bin/activate<br>
+pip install -r requirements.txt<br>
+echo -e "<br>
+[Unit]<br>
+Description=Gunicorn instance to serve Gunicorn $api_service<br>
+After=network.target<br>
+[Service]<br>
+User=$user<br>
+Group=$group<br>
+WorkingDirectory=$api<br>
+Environment='PATH=$api/venv/bin'<br>
+ExecStart=$api/venv/bin/gunicorn --workers 4 --bind unix:$api_service.sock -m 007 wsgi:app<br>
+[Install]<br>
+WantedBy=multi-user.target<br>
+" > /etc/systemd/system/$api_service.service<br>
+rm -f /etc/nginx/sites-enabled/default<br>
+echo -e "<br>
+server {<br>
+   listen $port;<br>
+   server_name $ip;<br>
+   client_max_body_size 100M;<br>
+   location / {<br>
+       include proxy_params;<br>
+       proxy_pass http://unix:$api/$api_service.sock;<br>
+   }<br>
+}" > /etc/nginx/sites-enabled/$api_service<br>
+systemctl enable apig14<br>
+systemctl stop apig14<br>
+systemctl start apig14<br>
+systemctl stop nginx<br>
+systemctl start nginx<br>
+echo "Instalación terminada "`date '+%Y%m%d%H%M%S'`<br>
 
 ##  Crear servicio AutoScaling en instancia Elastic Compute Cloud (EC2) Servicio Web.
 
-1. xx
+1. Acceder al servicio EC2.
+2. Buscar en el menú izquierdo en la parte inferior la etiqueta Auto Scaling. Allí seleccionar la opción Grupos de auto scaling.
+3. Elegir la plantilla de lanzamiento que se elaboró en la sección anterior.
+4. Elegir las opciones de lanzamiento de instancias
+5. Configurar las opciones avanzadas
+6. Configurar políticas de escalado y tamaño de grupo
+7. Añadir notificación
+8. Añadir etiqueta
+9. Revisar y aprobar.
+
+## Crea el servicio de balanceo de carga en instancia Elastic Compute Cloud (EC2) Servicio Web.
+
+1. Acceder al servicio EC2.
+2. Buscar en el menú izquierdo en la parte inferior la etiqueta Load Balancing. Allí seleccionar la opción Load Balancers.
+3. Seleccionar el botón Crear Balanceador de Carga.
+4. Dentro de las opciones desplegadas seleccione Balanceador de carga de aplicaciones.
+5. Complete el formulario con la información solicitada.
 
 ## Mantener el Servicio Relational Database Service (RDS) con Base Datos PostgreSQL.
 
@@ -14,121 +111,7 @@
 
 ## Se mantiene el servicio SES ```Simple Email Service```.
 
-1. La conguración del servicio se puede ver en la entrega [anterior](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/wiki/migracion#configurar-simple-email-service-ses).
-
-## Configurar el servidio de AutoScaling para el ```Web Server``` en Instancia EC2.
-
-1. xx
-2. Emplenado el siguiente script:
-```
-#!/usr/bin/bash
-# -*- coding: utf-8 -*-
-​
-# ----------------------------------------------------------------------------
-​
-# Definición del script para descargar el proyecto e instalar los servicios en el Web Server.
-​
-# ----------------------------------------------------------------------------
-​
-# creditos
-# __author__ = "José López Lesmes"
-# __review__ = "Santiago Salinas Vargas"
-# __copyright__ = "Grupo 14"
-# __credits__ = ["Grupo 14"]
-# __license__ = "GPLv3"
-# __version__ = "1.0.0"
-# __email__ = "jl.lopez77.edu.co"
-# __status__ = "Dev"
-# __date__ = "2021-11-10 18:00"
-​
-# ----------------------------------------------------------------------------
-​
-# Preparar el sistema para la instalación de los servicios.
-​
-apt update
-apt upgrade
-apt install git
-git config --global user.name "J3LopezL"
-git config --global user.email jl.lopez77@uniandes.edu.co
-apt install python3.8-venv
-apt install python3-pip python3-dev build-essential libssl-dev libffi-dev python3-setuptools
-apt install nginx
-usermod "$(whoami)" -a -G www-data
-​
-function servicioApi(){
-  echo "[Unit]" | tee -a /etc/systemd/system/apig14.service
-  echo "Description=Gunicorn instance to serve Gunicorn apig14" | tee -a /etc/systemd/system/apig14.service
-  echo "After=network.target" | tee -a /etc/systemd/system/apig14.service
-  echo -e | tee -a /etc/systemd/system/apig14.service
-  echo "[Service]" | tee -a /etc/systemd/system/apig14.service
-  echo "User=$(whoami)" | tee -a /etc/systemd/system/apig14.service
-  echo "Group=www-data" | tee -a /etc/systemd/system/apig14.service
-  echo "WorkingDirectory=/home/"$(whoami)"/Proyecto-Grupo14-202120/Backend" | tee -a /etc/systemd/system/apig14.service
-  echo "Environment="PATH=/home/"$(whoami)"/Proyecto-Grupo14-202120/Backend/venv/bin"" | tee -a /etc/systemd/system/apig14.service
-  echo "ExecStart=/home/"$(whoami)"/Proyecto-Grupo14-202120/Backend/venv/bin/gunicorn --workers 4 --bind unix:apig14.sock -m 007 wsgi:app" | tee -a /etc/systemd/system/apig14.service
-  echo -e | tee -a /etc/systemd/system/apig14.service
-  echo "[Install]" | tee -a /etc/systemd/system/apig14.service
-  echo "WantedBy=multi-user.target" | tee -a /etc/systemd/system/apig14.service
-}
-​
-function servicioNginx(){
-  echo "server {" | tee -a /etc/nginx/sites-available/apig14
-  echo "    listen 8080;" | tee -a /etc/nginx/sites-available/apig14
-  echo "    server_name 172.16.1.251;" | tee -a /etc/nginx/sites-available/apig14
-  echo "    client_max_body_size 100M;" | tee -a /etc/nginx/sites-available/apig14
-  echo -e | tee -a /etc/nginx/sites-available/apig14
-  echo "    location / {" | tee -a /etc/nginx/sites-available/apig14
-  echo "        include proxy_params;" | tee -a /etc/nginx/sites-available/apig14
-  echo "        proxy_pass http://unix:/home/"$(whoami)"/Proyecto-Grupo14-202120/Backend/apig14.sock;" | tee -a /etc/nginx/sites-available/apig14
-  echo "    }" | tee -a /etc/nginx/sites-available/apig14
-  echo "}" | tee -a /etc/nginx/sites-available/apig14
-}
-​
-echo "Inicia configuración instancia web "`date '+%Y%m%d%H%M%S'`
-Proyecto="/home/"$(whoami)"/Proyecto-Grupo14-202120"
-​
-# Verificar la existencia de la carpeta del proyecto.
-if [ ! -d $Proyecto ]; then
-  cd /home/"$(whoami)"/
-  # Descarga del repositorio los archivos requeridos
-  git clone -b releasev2 git@github.com:MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120.git
-  Api="/home/"$(whoami)"/Proyecto-Grupo14-202120/Backend"
-  # Verifica que se haya descargado la carpeta principal del proyecto
-  if [ -d $Api ]; then
-    cd $Proyecto
-    # Borra directorios no requeridos
-    rm -rf Docs_Postman
-    rm -rf images
-    cd $Api
-    # rm -rf files
-    rm -rf scripts
-    # Instalación del ambiente virtual
-    python3 -m venv venv
-    # Activa el ambiente virtual
-    source venv/bin/activate
-    # Instala los paquetes requeridos para el proyecto 
-    pip install -r requirements.txt
-    # Desactiva el ambiente virtual
-    deactivate
-    # Crear el servicio de Gunicorn con el nombre apig14 en el sistema.
-    servicioApi
-    # Habilitar el servicio de Nginx por el puerto 8080 sock apig14.
-    rm -rf /etc/nginx/sites-available/*
-    rm -rf /etc/nginx/sites-enabled/*
-    servicioNginx
-    # Iniciar los servicios instalados.
-    systemctl start apig14
-    systemctl enable apig14
-    ln -s /etc/nginx/sites-available/apig14 /etc/nginx/sites-enabled
-    systemctl restart nginx
-    ufw allow 'Nginx Full'
-  else
-    echo "Se presento un error en la descarga del repositorio"
-  fi
-echo "Instalación terminada "`date '+%Y%m%d%H%M%S'`
-fi
-```
-3. El script es lanzado en cada una de las instacias scaladas al momento de su creación.
+1. La configuración del servicio se puede ver en la entrega [anterior](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/wiki/migracion#configurar-simple-email-service-ses).
 
 ## Se mantiene la Configuración del ```Worker``` en Instancia EC2.
 
@@ -136,4 +119,8 @@ fi
 
 ## Configurar el Bucket S3 ```Simple Cloud Storage (S3)```.
 
-1. xxx
+1. Acceder al servicio s2.
+2. Buscar en el menú izquierdo la opción Buckets.
+3. Seleccionar el botón Crear bucket.
+4. Completar el formulario con la información solicitada.
+
