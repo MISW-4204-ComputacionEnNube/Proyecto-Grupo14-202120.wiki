@@ -8,7 +8,7 @@
 2. Buscar en el menú izquierdo en la parte superior la etiqueta Instancias. Allí seleccionar la opción Plantillas de lanzamiento.
 3. Seleccionar el botón Crear Plantilla de Lanzamiento.
 4. En la ventana de formulario llenar la información solicitada.
-5. Importante, en la parte final del formulario, en los detalles avanzados, se solicita 'datos de usuario' en donde se debe incluir el script bash de ajuste del funcionamiento de la máquina virtual:
+5. Importante, en la parte final del formulario, en los detalles avanzados, se solicita 'datos de usuario' en donde se debe incluir el script bash de ajuste del funcionamiento de la máquina virtual, que se encuentra enseguida y se descarga en el repositorio en la carpeta scripts [aquí](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/blob/master/Backend/scripts/boot.sh):
 ```
 user="ubuntu"<br>
 group="www-data"<br>
