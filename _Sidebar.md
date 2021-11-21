@@ -24,7 +24,7 @@ Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez7
 * [Actividades Requeridas Migración](migracionaws2)
 * [Aplicación sobre AWS](appaws2)
 * [Escenarios y Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EdCZcHWwUQpDmJM-Pf81tW0BWrkBbQRS0SMOWvHSdzMmZQ?e=WbeI5U) Pendiente
-* [Release V3.0.0]() Pendiente
+* [Release V3.0.0](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/releases/tag/V3.0.0)
 * Casos de Estudio AWS. <br> [sin Alta Disponibilidad](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/Ed30cGdWghpDrwY1gAGg1C0BU0OAyRqLQ9sNjobqeLMuUQ?e=SBrn8m) <br>
 [con Alta Disponibilidad](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/ES_LVLZXY-lJkmc4mRrXQtQBLsmDWQSGzbRvV_ZCsvPiAQ?e=Xpp4AA) <br>
 * Sustentación. <br> [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salinasv_uniandes_edu_co/ETKLGI5-7ldPjCyO00BoVx0BvA70PHhtB6AKSEu-_6FpKg?e=2I0Ccm) <br> [API]() Pendiente <br>
