@@ -9,7 +9,7 @@
 3. Seleccionar el botón Crear Plantilla de Lanzamiento.
 4. En la ventana de formulario llenar la información solicitada.
 5. Importante, en la parte final del formulario, en los detalles avanzados, se solicita 'datos de usuario' en donde se debe incluir el script bash de ajuste del funcionamiento de la máquina virtual:
-
+```
 user="ubuntu"<br>
 group="www-data"<br>
 pro_name="Proyecto-Grupo14-202120"<br>
@@ -82,6 +82,7 @@ systemctl start apig14<br>
 systemctl stop nginx<br>
 systemctl start nginx<br>
 echo "Instalación terminada "`date '+%Y%m%d%H%M%S'`<br>
+```
 
 ##  Crear servicio AutoScaling en instancia Elastic Compute Cloud (EC2) Servicio Web.
 
