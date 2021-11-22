@@ -120,8 +120,7 @@ echo "Instalación terminada "`date '+%Y%m%d%H%M%S'`<br>
 
 ## Configurar el Bucket S3 ```Simple Cloud Storage (S3)```.
 
-1. Acceder al servicio s2.
+1. Acceder al servicio S3.
 2. Buscar en el menú izquierdo la opción Buckets.
 3. Seleccionar el botón Crear bucket.
 4. Completar el formulario con la información solicitada.
-
