@@ -31,10 +31,10 @@ Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez7
 * Pruebas. <br> [Estrés](https://uniandes-my.sharepoint.com/:v:/g/personal/b_algutria_uniandes_edu_co/EYDqxS7ypEtGtN1-v7PQHJgBKdYM9nL1h3PD8FNcdkxMOA?e=2bSdl6) <br>[Carga](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salinasv_uniandes_edu_co/ERZBH2WlR3JMtGFtKbl4ht0BhbfVzicgZdMbv59enhQgXg?e=8lUmyC)
 
 ### Sistema conversión AWS 3
-* [Documento arquitectura]()
+* [Documento arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EVLnYnQpZqFDqOHhlOnK96wBd8x59cag1ocytowXQKOx5A?e=VdJtcm)
 * [Actividades Requeridas Migración](migracionaws3)
 * [Aplicación sobre AWS](appaws3)
-* [Escenarios y Pruebas]()
+* [Escenarios y Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EZwQ1-JRn25DjEkbiVjNjtQBe2cU475h5pgo12hcMSkhUw?e=6Ziba9)
 * [Release V4.0.0]()
 * Sustentación. <br> [AWS]() y [API]()<br>
 * Pruebas. <br> [Estrés]() y [Carga]()
