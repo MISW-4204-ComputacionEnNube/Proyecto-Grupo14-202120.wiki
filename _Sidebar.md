@@ -31,7 +31,6 @@ Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez7
 * Pruebas. <br> [Estrés](https://uniandes-my.sharepoint.com/:v:/g/personal/b_algutria_uniandes_edu_co/EYDqxS7ypEtGtN1-v7PQHJgBKdYM9nL1h3PD8FNcdkxMOA?e=2bSdl6) <br>[Carga](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salinasv_uniandes_edu_co/ERZBH2WlR3JMtGFtKbl4ht0BhbfVzicgZdMbv59enhQgXg?e=8lUmyC)
 
 ### Sistema conversión AWS 3
-#### Scaling Worker
 * [Documento arquitectura]()
 * [Actividades Requeridas Migración](migracionaws3)
 * [Aplicación sobre AWS](appaws3)
