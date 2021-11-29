@@ -34,7 +34,7 @@ Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez7
 * [Documento arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EVLnYnQpZqFDqOHhlOnK96wBd8x59cag1ocytowXQKOx5A?e=VdJtcm)
 * [Actividades Requeridas Migración](migracionaws3)
 * [Aplicación sobre AWS](appaws3)
-* [Escenarios y Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EZwQ1-JRn25DjEkbiVjNjtQBe2cU475h5pgo12hcMSkhUw?e=6Ziba9)
+* [Escenarios y Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/EWcR_rtBsStOvx7-II1DGUYBlhsj8EKnOACRB5Mdf6S_Hg?e=OU8kY1)
 * [Release V4.0.0]()
 * Sustentación. <br> [AWS]() y [API]()<br>
 * Pruebas. <br> [Estrés]() y [Carga]()
