@@ -35,4 +35,4 @@ Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez7
 * [Actividades Requeridas Migración](migracionaws3)
 * [Aplicación sobre AWS](appaws3)
 * [Escenarios y Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/EWcR_rtBsStOvx7-II1DGUYBlhsj8EKnOACRB5Mdf6S_Hg?e=OU8kY1)
-* [Release V4.0.0]()
+* [Release V4.0.0](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/releases/tag/v4.0.0)
