@@ -31,7 +31,7 @@ Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez7
 * Pruebas. <br> [Estrés](https://uniandes-my.sharepoint.com/:v:/g/personal/b_algutria_uniandes_edu_co/EYDqxS7ypEtGtN1-v7PQHJgBKdYM9nL1h3PD8FNcdkxMOA?e=2bSdl6) <br>[Carga](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salinasv_uniandes_edu_co/ERZBH2WlR3JMtGFtKbl4ht0BhbfVzicgZdMbv59enhQgXg?e=8lUmyC)
 
 ### Sistema conversión AWS 3
-* [Documento arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/jl_lopez77_uniandes_edu_co/EVLnYnQpZqFDqOHhlOnK96wBd8x59cag1ocytowXQKOx5A?e=VdJtcm)
+* [Documento arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/EYUu8DtuWsxMn-6SGJkdN9ABwH82PfYH3TCeHDPt2aVjRQ?e=f1i51e)
 * [Actividades Requeridas Migración](migracionaws3)
 * [Aplicación sobre AWS](appaws3)
 * [Escenarios y Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/EWcR_rtBsStOvx7-II1DGUYBlhsj8EKnOACRB5Mdf6S_Hg?e=OU8kY1)
