@@ -36,5 +36,3 @@ Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez7
 * [Aplicación sobre AWS](appaws3)
 * [Escenarios y Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/jl_lopez77_uniandes_edu_co/EWcR_rtBsStOvx7-II1DGUYBlhsj8EKnOACRB5Mdf6S_Hg?e=OU8kY1)
 * [Release V4.0.0]()
-* Sustentación. <br> [AWS]() y [API]()<br>
-* Pruebas. <br> [Estrés]() y [Carga]()
