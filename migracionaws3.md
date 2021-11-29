@@ -31,5 +31,13 @@
 
 ##  Crear servicio Simple Queue Service (SQS) Servicio de Colas para manejar las tareas del Worker.
 
-1.
-2. 
+1. Acceder al servicio SQS y crear una cola. <br>
+2. En el formulario desplegado indicar que se trata una de tipo FIFO y asignar el nombre, el resto de parametros se pueden dejar por defecto.
+3. Oprimir en el botón "crear una cola".
+4. Luego de crear la cola se tiene que sociar a un servicio de notificación SNS.
+
+##  Crear servicio Simple Notification Service (SNS) Servicio de notificación de mensajes para manejar las tareas del Worker.
+
+1. Acceder al servicio SNS y crear un tema. <br>
+2. En el formulario desplegado indicar que se trata una de tipo FIFO y asignar el nombre, el resto de parametros se pueden dejar por defecto.
+3. Se debe crear una suscripción que vincule el SNS y el SQS.
