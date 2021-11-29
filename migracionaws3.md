@@ -20,7 +20,7 @@
 
 1. Terminar la instancia que hacía EC2 que servia de Worker. <br>
 2. Acceder al servicio EC2 y seleccionar y crear la Plantillas de lanzamiento. <br>
-3. Incorporar el script que cada una de las instancias del worker requiere para realizar el trabajo de conversión en la sección detalles avanzados, el cual se encuentra en el repositorio en la carpeta scripts [aquí]() <br>
+3. Incorporar el script que cada una de las instancias del worker requiere para realizar el trabajo de conversión en la sección detalles avanzados, script que realiza la conversión de archivos y que no fue posible instalar al iniciar las instacias ya que no se obtuvo acceso a internet.<br>
 
 ##  Crear servicio AutoScaling Elastic Compute Cloud (EC2) Servicio Worker.
 
