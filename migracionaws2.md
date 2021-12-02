@@ -30,35 +30,6 @@
 4. Dentro de las opciones desplegadas seleccione Balanceador de carga de aplicaciones.
 5. Complete el formulario con la información solicitada.
 
-## Crear la plantilla de instanciación de las máquinas virtuales Worker.
-
-1. Acceder al servicio EC2.
-2. Buscar en el menú izquierdo en la parte superior la etiqueta Instancias. Allí seleccionar la opción Plantillas de lanzamiento.
-3. Seleccionar el botón Crear Plantilla de Lanzamiento.
-4. En la ventana de formulario llenar la información solicitada.
-5. Importante, en la parte final del formulario, en los detalles avanzados, se solicita 'datos de usuario' en donde se debe incluir el script bash de ajuste del funcionamiento de la máquina virtual, que se encuentra enseguida y se descarga en el repositorio en la carpeta scripts [aquí](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/blob/master/Backend/scripts/boot_worker.sh)
-
-##  Crear servicio AutoScaling en instancia Elastic Compute Cloud (EC2) Servicio Worker.
-
-1. Acceder al servicio EC2.
-2. Buscar en el menú izquierdo en la parte inferior la etiqueta Auto Scaling. Allí seleccionar la opción Grupos de auto scaling.
-3. Elegir la plantilla de lanzamiento que se elaboró en la sección anterior.
-4. Elegir las opciones de lanzamiento de instancias
-5. Configurar las opciones avanzadas
-6. Configurar políticas de escalado y tamaño de grupo
-7. Añadir notificación
-8. Añadir etiqueta
-9. Revisar y aprobar.
-
-##  Crear servicio de cola de mensajes (SQS).
-
-1. Acceder al servicio SQS.
-2. Buscar en la pantalla desplegada el botón Crear una cola.
-3. Elegir como tipo de cola FIFO.
-4. Asignarle un nombre a la cola.
-5. Dejar el resto de parámetros como están por defecto
-9. Oprimir el botón de crear cola.
-
 ## Mantener el Servicio Relational Database Service (RDS) con Base Datos PostgreSQL.
 
 1. Continuar con el motor de Base de Datos PostgreSQL y la base de datos vynils. <br>
@@ -69,6 +40,10 @@
 
 1. La configuración del servicio se puede ver en la entrega [anterior](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/wiki/migracion#configurar-simple-email-service-ses).
 
-## Se mantiene el servicio Bucket S3 ```Simple Cloud Storage (S3)```.
+## Se crea el servicio Bucket S3 ```Simple Cloud Storage (S3)```.
 
-1. La configuración del servicio se puede ver en la entrega [anterior](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/wiki/migracion#configurar-simple-email-service-ses).
+1. Acceder al servicio S3.
+2. Buscar en la barra al lado derecho el botón de Crear Bucket.
+3. Se define un nombre para el nuevo bucket.
+4. Se configuran las opciones desplegadas.
+5. Se oprime el botón Crear bucket.
