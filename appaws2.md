@@ -6,4 +6,4 @@
 * Los archivos son guradados y despachados desde el servicio Simple Cloud Storage (S3), servicio al cual solo puede acceder las máquinas Web y Worker mediante credenciales.
 * La aplicación utiliza el servicio de correo electrónico Simple Email Service (SES) para notificar a los usuarios una vez el archivo a sido convertido.
 * Arquitectura actual. <br> <br>
-![AWS2](https://github.com/J3LopezL/Imagenes/blob/main/AWS-API.png)
+![AWS2](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salinasv_uniandes_edu_co/EWpvWeM0TRFOmUVCPlTk8E4BC6yKkvzhNlOLABf3aB7HhA?e=gB8nzDg)
