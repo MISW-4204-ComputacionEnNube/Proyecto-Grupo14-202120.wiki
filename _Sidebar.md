@@ -37,7 +37,7 @@ Sustentación: [AWS](https://uniandes-my.sharepoint.com/:v:/g/personal/jl_lopez7
 * [Escenarios y Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/s_salinasv_uniandes_edu_co/EYe9kGMIajNJlUHXi36XccoB8iTud8xD1RCKtSJQXOtEmw?e=go0f2A)
 * [Release V5.0.0](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/releases/tag/V5.0.0)
 * Sustentación. <br> [AWS](https://youtu.be/IBJAR405eBU) <br> [API](https://youtu.be/K1o_ZyHBp7U)<br>
-* Pruebas. <br> [Estrés](https://uniandes-my.sharepoint.com/:v:/g/personal/b_algutria_uniandes_edu_co/EYDqxS7ypEtGtN1-v7PQHJgBKdYM9nL1h3PD8FNcdkxMOA?e=2bSdl6) <br>[Carga](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salinasv_uniandes_edu_co/EYqFEqKEDO5GnocHeOM-XNsB-ODC20H4nqY654MTsSgY2A?e=fha8nx)
+* Pruebas. <br> [Estrés](https://uniandes-my.sharepoint.com/:v:/g/personal/b_algutria_uniandes_edu_co/EYDqxS7ypEtGtN1-v7PQHJgBKdYM9nL1h3PD8FNcdkxMOA?e=2bSdl6) <br>[Carga](https://youtu.be/MUhQvNUGZ3s)
 
 
 ### Sistema Heroku
