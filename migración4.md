@@ -1,6 +1,7 @@
 ##  Configurar servicio Web en Heroku.
 
 1. Crear el archivo de configuración que recibe Heroku para la creación de la instancia Web, utilizando en archivo boot.sh. <br>
+2. Se entrega action en github [aquí](https://github.com/MISW-4204-ComputacionEnNube/Proyecto-Grupo14-202120/blob/master/.github/workflows/main.yml).
 
 ## Configurar servicio worker.
 
